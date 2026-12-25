@@ -6,7 +6,7 @@
 
 | 角色卡 | 子目录 | 酒馆内更新源填写 | 当前版本 | 当前文件 |
 | --- | --- | --- | --- | --- |
-| 《苍垣纪》 | `cangyuanji/` | `yiyinan195-png/jueseka/cangyuanji` | `v2.4.2` | `update-manifest.json`、`update-bundle.json`、`assets/`（1 张舆图 + 28 真人 + 28 动漫立绘兜底镜像） |
+| 《苍垣纪》 | `cangyuanji/` | `yiyinan195-png/jueseka/cangyuanji` | `v2.4.3` | `update-manifest.json`、`update-bundle.json`、`assets/`（1 张舆图 + 28 真人 + 28 动漫立绘兜底镜像） |
 
 ## 玩家更新说明
 

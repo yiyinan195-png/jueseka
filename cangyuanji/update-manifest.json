@@ -1,14 +1,34 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "cardName": "苍垣纪",
-  "version": "2.5.1",
-  "builtAt": "2026-12-29T08:40:57.420Z",
-  "sha256": "C8B18C17F99922932B490AAE5A678165B2606275E67ED2330EC45B8F2854EC64",
-  "bundleBytes": 1105418,
-  "worldbookName": "苍垣界 v2.5.1",
+  "version": "2.6.0",
+  "builtAt": "2026-12-29T09:12:32.079Z",
+  "sha256": "0645EE5F28478184026C598465E8E3FDBB0A42D6E1AAB966C8CED592BB2E59BA",
+  "bundleBytes": 1210426,
+  "worldbookName": "苍垣界 v2.6.0",
   "worldbookEntryCount": 29,
   "regexCount": 4,
+  "helperScriptCount": 1,
+  "schemaSha256": "FBBF1D319F49090C0F0FD5A7C8C85A505FEF190FC21BF48845F1C99B5103C1DC",
+  "cardMetaFields": [
+    "character_version",
+    "description",
+    "scenario",
+    "mes_example",
+    "creator_notes",
+    "first_mes"
+  ],
+  "assetCount": 57,
+  "assetPatchCount": 0,
+  "capabilities": [
+    "worldbook",
+    "regex",
+    "helperScripts",
+    "cardMeta",
+    "assetDelta"
+  ],
   "changelog": [
+    "v2.6.0：轻量全能热更新底座 + 后期多基地与迁址管理（整合 v2.5.1–v2.6.0 全部升级）——① 热更新包升级 schemaVersion: 2，纳入轻量 `MVU · 变量运行时`（含 schema.js 变量校验，与导出卡逐字节一致，不含 2.87 MB 离线图包）、卡面 6 项白名单文案（character_version / description / scenario / mes_example / creator_notes / first_mes）及 57 张图 SHA-256 哈希索引与可选增量补图覆盖层（IndexedDB 持久化，无变 0 流量，按需差量拉取，重导本次 PNG 后未来绝大多数更新免重导）；② 科技树新增折叠抽屉「管理隐藏基地（更改位置 / 搬迁 / 新建）」，支持搬迁/改名、新建分基地/主基地/安全屋、切换主基地（新基建自动归档至新主基地）及两步确认废弃拆除，兼容旧单字符串 `隐藏基地据点`；③ 整合三阶混能与反物质能源体系及 9 大基地基建「须由正文扎实落地」防穿帮指令；世界书同步命名为《苍垣界 v2.6.0》",
     "v2.5.1：三阶混能与反物质能源体系 + 基地基建正文落地防穿帮——便携终端待机降至每 10 日仅耗 1%（T1 后 30 日/1%），能源线 T2→T5 自动将灵石→常规能源效率升至 1.0×→2.5×→6.0×→15.0× 且 T2 起终端常驻满电；战略高维武器改走「反物质储能环主供能 + 上品灵石引子」（缺电可按转能效率强行超载补足，不足阻断）；新增可选 `隐藏基地据点` 锚点并为 9 大实体基地基建节点注入【基地基建 · 须由正文扎实落地】导演指令，杜绝点了科技却默认已有基地；世界书同步命名为《苍垣界 v2.5.1》",
     "v2.5.0：架构大版本定版——远程更新清单新增分级重导 PNG 提醒（requiresReimport / minSeamlessVersion / reimportReason），底层校验脚本或图包升级时自动提醒重导最新 PNG，纯世界书/界面小版本继续无缝热更；整合世界书 KV 缓存分层（29 条与 20 条绿灯零删）、仅首轮生效的「首楼起笔导演法则」+ 2 段文风示范 + 可选「首楼切入节奏」与异步 MVU 预写防竞态、「清宁大事记」长线记忆锚点与前端正则安全压缩瘦身（-15%）；世界书同步命名为《苍垣界 v2.5.0》",
     "v2.4.5：零漏设定架构升级与首楼导演体系——世界书启用 KV 缓存分层（29 条与 20 条绿灯关键词零删，常驻核心保字节级前缀稳定，人物总录与支线池下沉 @D3、绿灯条目统一 @D4）；强化「开局向导 → AI 首楼生成」链路（新增仅首轮生效的「首楼起笔导演法则」与 2 段文风示范、开局同步正则限深 0–2、开局向导新增可选「首楼切入节奏」并修复异步 MVU 预写竞态）；新增「清宁大事记」可选长线记忆锚点（0 初始键膨胀，支持终端增删）；前端正则安全压缩减重 ~15%（更新包缩至 ~1.06 MB）；世界书同步命名为《苍垣界 v2.4.5》",
@@ -36,7 +56,7 @@
     "v2.1.0：修仙画风四维铁律、双轨一键热更新中心、统一 NPC 编辑器（AI/API/离线随机）、未结识基础图鉴"
   ],
   "requiresReimport": true,
-  "minSeamlessVersion": "2.5.1",
-  "reimportReason": "v2.5.1 新增三阶混能与反物质能源体系及「隐藏基地据点」4 个 Schema 变量校验字段，建议直接重导最新「苍垣纪.png」获取完整体验。",
+  "minSeamlessVersion": "2.6.0",
+  "reimportReason": "v2.6.0 升级轻量全能热更新底座（含 Schema 变量校验、卡面文案与增量图片覆盖层）并新增多基地「基地据点列表」Schema 字段，建议重导本次最新「苍垣纪.png」，后续绝大多数更新将可免重导无缝热更。",
   "bundleUrl": "update-bundle.json"
 }
